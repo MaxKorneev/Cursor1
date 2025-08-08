@@ -1,0 +1,10 @@
+# Enable IPv6 for dual stack socket
+CONFIG_LWIP_IPV6=y
+CONFIG_LWIP_IPV6_DHCP6=n
+
+# Increase http server defaults
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=1024
+CONFIG_HTTPD_MAX_URI_LEN=512
+
+# Wi-Fi
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=y
